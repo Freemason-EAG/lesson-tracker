@@ -47,24 +47,24 @@
 <body>
   <h1>Lesson Tracker</h1>
 
-  <label for="totalLessons">Всего уроков:</label>
-  <input type="number" id="totalLessons" placeholder="Введите общее количество уроков">
+  <label for="end-date">Дата окончания обучения:</label>
+  <input type="date" id="end-date">
 
-  <label for="completedLessons">Пройдено уроков:</label>
-  <input type="number" id="completedLessons" placeholder="Введите количество пройденных уроков">
+  <label for="remaining-lessons">Оставшиеся уроки:</label>
+  <input type="number" id="remaining-lessons" placeholder="Введите количество оставшихся уроков">
 
-  <label for="endDate">Дата окончания обучения:</label>
-  <input type="date" id="endDate">
-
-  <button id="calculateBtn">Рассчитать</button>
+  <button id="save-data">Сохранить данные</button>
 
   <div id="progress">
     <h2>Прогресс</h2>
     <div class="bar">
-      <div class="bar-inner" id="progressBar">0%</div>
+      <div class="bar-inner" id="progress-bar">0%</div>
     </div>
-    <p id="dailyGoal"></p>
-    <p id="todayGoal"></p>
+    <p>Пройдено уроков: <span id="completed">0</span></p>
+    <p>Осталось уроков: <span id="remaining">0</span></p>
+    <p>Среднее количество уроков в день: <span id="daily-target">0</span></p>
+    <p>Сегодня нужно пройти уроков: <span id="today-target">0</span></p>
+    <p id="pace-status"></p>
   </div>
 
   <script src="./renderer.js"></script>
